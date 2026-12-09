@@ -1,0 +1,26 @@
+# Find'n'Crop is a dependency-free Node app: server.js embeds every page as base64.
+# The build writes those pages to dist/ as static files, without starting the server.
+[build]
+  command = "node scripts/build-static.mjs"
+  publish = "dist"
+
+# The same clean URLs server.js maps to its pages.
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/signup"
+  to = "/account.html"
+  status = 200
+
+[[redirects]]
+  from = "/login"
+  to = "/account.html"
+  status = 200
+
+[[redirects]]
+  from = "/account"
+  to = "/account.html"
+  status = 200
